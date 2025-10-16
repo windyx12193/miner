@@ -1,0 +1,1 @@
+2025-10-09 18:03:07 | ERROR: helix_get_me failed; token invalid or insufficient scope
